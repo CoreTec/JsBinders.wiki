@@ -1,4 +1,3 @@
-# ValueBinder
 ## Definition
 ## Properties and Methods
 ## Usage
